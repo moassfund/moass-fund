@@ -1,13 +1,6 @@
 {
-  "updated": 1798536769343,
+  "updated": 1798567146490,
   "points": [
-    {
-      "t": 1790796546354,
-      "price": 0,
-      "backing": 0,
-      "treasuryUsd": 0,
-      "gme": 24.716177
-    },
     {
       "t": 1790800142125,
       "price": 0,
@@ -5040,6 +5033,13 @@
       "backing": 0,
       "treasuryUsd": 0,
       "gme": 21.571612
+    },
+    {
+      "t": 1798567146490,
+      "price": 0,
+      "backing": 0,
+      "treasuryUsd": 0,
+      "gme": 21.414164
     }
   ]
 }
